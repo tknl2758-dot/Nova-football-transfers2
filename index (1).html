@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Football</title>
+<style>
+/* ======= الخطوط ======= */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap');
+
+/* ======= إعادة تهيئة أساسية ======= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background: linear-gradient(to bottom, #0a0a0a, #1b1b1b);
+    color: #fff;
+    line-height: 1.7;
+    padding-bottom: 50px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ======= العنوان الرئيسي ======= */
+h1 {
+    font-size: 3rem;
+    text-align: center;
+    font-weight: 900;
+    background: linear-gradient(to right, gold, crimson);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* ======= القائمة ======= */
+header {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+
+.navigetion ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.navigetion a {
+    color: gold;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 700;
+    position: relative;
+}
+
+.navigetion a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: -5px;
+    left: 0;
+    background: crimson;
+    transition: width 0.3s ease;
+}
+
+.navigetion a:hover::after {
+    width: 100%;
+}
+
+/* ======= الصور ======= */
+img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-shadow: 0 0 20px rgba(255,255,255,0.1);
+}
+
+/* ======= العناوين الفرعية ======= */
+h2, h3, h4, h5 {
+    margin: 15px 0;
+    color: gold;
+}
+
+/* ======= الأزرار ======= */
+.download-btn {
+    background: crimson;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: gold;
+    color: #000;
+}
+
+/* ======= الفوتر ======= */
+footer {
+    background: rgba(255,255,255,0.05);
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: crimson;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: gold;
+}
+
+/* ======= الحركات ======= */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>NoVa </h1>
+    <h1>Football</h1>
+    <header>
+        <nav class="navigetion">
+            <ul>
+                <li><a href="#transfer">transfer</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <section class="transfer" id="transfer"></section>
+
+    <!-- كل المحتوى اللي انت بعتُه -->
+    <h3>Man Utd sign 6'5" RB Leipzig striker - Is Benjamin Sesko ready for the Premier League</h3>
+    <img src="https://tmssl.akamaized.net//images/foto/galerie/sesko-man-utd-spotlight-1754577669-174279.png">
+    <h4>Manchester United confirmed the signing of RB Leipzig striker Benjamin Sesko on Saturday...</h4>
+    <hr>
+    <h5>€18m market value 
+Who is Newcastle target Malick Thiaw? AC Milan & Germany defender's stats analysed</h5>
+    <img src="https://tmssl.akamaized.net//images/foto/galerie/malick-thiaw-of-ac-milan-2024-25-1750946224-171114.jpg">
+    <h5>It's been a fairly chaotic and disappointing transfer window for Newcastle...</h5>
+    <hr>
+    <h5>Luciano Acosta sold to Fluminense - FC Dallas receive $4m plus add-ons</h5>
+    <img src="https://tmssl.akamaized.net//images/foto/galerie/luciano-acosta-to-fc-dallas-1754676685-174400.jpg">
+    <h5>FC Dallas have sold Luciano Acosta to Brazilian top club Fluminense...</h5>
+    <hr> 
+    <h4>€35m market value 
+AC Milan favourites - Five Manchester United exit options for Rasmus Højlund</h4>
+    <img src="https://tmssl.akamaized.net//images/foto/galerie/hojlund-spot-1754667355-174392.png">
+    <h4>Rasmus Højlund appears increasingly likely to depart Manchester United...</h4>
+    <hr>
+    <h5>League</h5>
+    <button onclick="window.location.href='https://www.premierleague.com/en'" class="download-btn">
+      premier league
+    </button>
+    <button onclick="window.location.href='https://www.legaseriea.it/en'" class="download-btn">
+      lega Serie A
+    </button>
+    <button onclick="window.location.href='https://www.spl.com.sa/en'" class="download-btn">
+      saudi pro league
+    </button>
+    <hr> 
+    <h2>Liverpool's sixth biggest sale - Darwin Núñez completes move to Saudi's Al-Hilal</h2>
+    <img src="https://tmssl.akamaized.net//images/foto/galerie/nunez-spot-1754514857-174194.png">
+    <h3>Darwin Núñez has completed his exit from Liverpool...</h3>
+    <hr>
+    <h2>Lucas Chevalier will wear the No.30 shirt at Paris Saint-Germain.</h2>
+    <img src="https://pbs.twimg.com/media/Gx7_vooWoAAxvGQ?format=jpg&name=small">
+    <hr>
+    <h2>Bilal El Khannouss could</h2>
+    <img src="https://pbs.twimg.com/media/Gx7qQNzWAAAQFnw?format=jpg&name=small">
+    <h4>Bilal El Khannouss could leave Leicester City...</h4>
+    <hr>
+    <h2>📝 𝗗𝗘𝗔𝗟 𝗗𝗢𝗡𝗘</h2>
+    <img src="https://pbs.twimg.com/media/Gx70KoAW8AELq8s?format=jpg&name=small">
+    <h4>Valencia have signed Filip Ugrinic from Young Boys...</h4>
+    <hr>
+    <h2>📝 𝗗𝗘𝗔𝗟 𝗗𝗢𝗡𝗘</h2>
+    <img src="https://pbs.twimg.com/media/Gx7lrXVWcAE1bhD?format=jpg&name=small">
+    <h3>West Ham have signed goalkeeper Mads Hermansen...</h3>
+    <hr>
+    <h2>Latest transfer news: Chelsea & Man Utd chase Donnarumma...</h2>
+    <img src="https://tmssl.akamaized.net//images/foto/galerie/gianluigi-donnarumma-psg-2024-2025-1048808851h-1728050155-150348.jpg">
+    <h4>The summer transfer window is officially open...</h4>
+    <hr>
+    <h2>Jadon Sancho chased by Serie A giants...</h2>
+    <img src="https://tmssl.akamaized.net//images/foto/galerie/jadon-sancho-manchester-united-2024-1721641697-143029.jpg">
+    <h4>Manchester United winger Jadon Sancho looks set to be on the move...</h4>
+    <hr>
+    <h2>Chelsea</h2>
+    <img src="https://pbs.twimg.com/media/Gx-KLXNXoAED_mQ?format=jpg&name=small">
+    <h3>Chelsea are to advance on Renato Veiga's sale...</h3>
+    <hr>
+    <h2>A deal for Liverpool to sign Alexander Isak remains absolutely ON...</h2>
+    <img src="https://pbs.twimg.com/media/Gx-cii2WgAAJGr7?format=jpg&name=small">
+</div>
+<footer>
+  <h3>Contact Us</h3>
+  <p>If you have any issues or want to report a problem, email us at:</p>
+  <p><a href="mailto:fgyiuop0@gmail.com">fgyiuop0@gmail.com</a></p>
+  <p>©️ 2025 NoVa. All rights reserved.</p>
+</footer>
+</body>
+</html>
